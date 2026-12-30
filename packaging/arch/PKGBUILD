@@ -1,0 +1,42 @@
+# Builds the checkout this file lives in: cd packaging/arch && makepkg -si
+pkgname=sudachi
+pkgver=1.0.15
+pkgrel=5
+pkgdesc='Nintendo Switch emulator forked from yuzu, with a redesigned interface'
+arch=(x86_64)
+license=(GPL-3.0-or-later)
+depends=(
+  boost-libs brotli enet ffmpeg fmt gcc-libs glibc hicolor-icon-theme libusb libva lz4 openssl
+  opus qt6-base qt6-svg sdl3 speexdsp vulkan-icd-loader zlib zstd zydis
+)
+makedepends=(
+  boost cmake gamemode ninja nlohmann-json qt6-tools robin-map spirv-headers
+  vulkan-headers vulkan-memory-allocator vulkan-utility-libraries
+)
+optdepends=(
+  'gamemode: performance governor while playing'
+  'qt6-translations: standard buttons and dialogs in your language'
+  'qt6-wayland: native Wayland session'
+)
+options=(!debug)
+
+build() {
+  # Asserts embed source paths, keep the home directory of the builder out of the package
+  local map="-ffile-prefix-map=$(realpath "$startdir/../..")=sudachi"
+  CFLAGS+=" $map"
+  CXXFLAGS+=" $map"
+
+  cmake -S "$startdir/../.." -B build -G Ninja \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
+    -DTITLE_BAR_FORMAT_IDLE="sudachi $pkgver" \
+    -DSUDACHI_ENABLE_LTO=ON \
+    -DSUDACHI_TESTS=OFF \
+    -Wno-dev
+  cmake --build build
+}
+
+package() {
+  DESTDIR="$pkgdir" cmake --install build
+}

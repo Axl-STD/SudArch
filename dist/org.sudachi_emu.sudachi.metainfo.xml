@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+SPDX-FileCopyrightText: 2021 yuzu Emulator Project
+SPDX-License-Identifier: CC0-1.0
+-->
+
+<component type="desktop-application">
+  <id>org.sudachi_emu.sudachi</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>sudachi</name>
+  <summary>Nintendo Switch emulator</summary>
+  <description>
+    <p>sudachi is a Nintendo Switch emulator forked from yuzu. This build targets Arch Linux: it uses the libraries of the distribution and runs natively on Wayland.</p>
+    <p>It needs keys and firmware dumped from your own console, and it must not be used to play games you have not legally obtained.</p>
+  </description>
+  <categories>
+    <category>Game</category>
+    <category>Emulator</category>
+  </categories>
+  <keywords>
+    <keyword>switch</keyword>
+    <keyword>emulator</keyword>
+  </keywords>
+  <launchable type="desktop-id">org.sudachi_emu.sudachi.desktop</launchable>
+  <provides>
+    <binary>sudachi</binary>
+    <binary>sudachi-cmd</binary>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>gamepad</control>
+  </supports>
+  <requires>
+    <memory>8192</memory>
+  </requires>
+  <recommends>
+    <memory>16384</memory>
+  </recommends>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer_name>sudachi Emulator Team</developer_name>
+  <content_rating type="oars-1.0"/>
+</component>

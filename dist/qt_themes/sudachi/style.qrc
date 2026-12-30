@@ -1,0 +1,65 @@
+<!--
+SPDX-FileCopyrightText: 2026 SudArch contributors
+SPDX-License-Identifier: GPL-2.0-or-later
+-->
+<RCC>
+    <qresource prefix="icons/sudachi_dark">
+        <file alias="index.theme">icons/index.theme</file>
+        <file alias="scalable/folder.svg">icons/scalable/folder.svg</file>
+        <file alias="scalable/bad_folder.svg">icons/scalable/bad_folder.svg</file>
+        <file alias="scalable/plus_folder.svg">icons/scalable/plus_folder.svg</file>
+        <file alias="scalable/chip.svg">icons/scalable/chip.svg</file>
+        <file alias="scalable/sd_card.svg">icons/scalable/sd_card.svg</file>
+        <file alias="scalable/star.svg">icons/scalable/star.svg</file>
+        <file alias="scalable/list-add.svg">icons/scalable/list-add.svg</file>
+        <file alias="scalable/plus.svg">icons/scalable/plus.svg</file>
+        <file alias="scalable/lock.svg">icons/scalable/lock.svg</file>
+        <file alias="scalable/view-refresh.svg">icons/scalable/view-refresh.svg</file>
+        <file alias="scalable/refresh.svg">icons/scalable/refresh.svg</file>
+        <file alias="scalable/sync.svg">icons/scalable/sync.svg</file>
+        <file alias="scalable/no_avatar.svg">icons/scalable/no_avatar.svg</file>
+        <file alias="scalable/connected.svg">icons/scalable/connected.svg</file>
+        <file alias="scalable/connected_notification.svg">icons/scalable/connected_notification.svg</file>
+        <file alias="scalable/disconnected.svg">icons/scalable/disconnected.svg</file>
+        <file alias="scalable/checked.svg">icons/scalable/checked.svg</file>
+        <file alias="scalable/failed.svg">icons/scalable/failed.svg</file>
+        <file alias="scalable/info.svg">icons/scalable/info.svg</file>
+        <file alias="scalable/search.svg">icons/scalable/search.svg</file>
+        <file alias="scalable/view-grid.svg">icons/scalable/view-grid.svg</file>
+        <file alias="scalable/view-list.svg">icons/scalable/view-list.svg</file>
+        <file alias="scalable/view-sort.svg">icons/scalable/view-sort.svg</file>
+    </qresource>
+    <qresource prefix="icons/sudachi_light">
+        <file alias="index.theme">icons/index.theme</file>
+        <file alias="scalable/folder.svg">icons/scalable/folder.svg</file>
+        <file alias="scalable/bad_folder.svg">icons/scalable/bad_folder.svg</file>
+        <file alias="scalable/plus_folder.svg">icons/scalable/plus_folder.svg</file>
+        <file alias="scalable/chip.svg">icons/scalable/chip.svg</file>
+        <file alias="scalable/sd_card.svg">icons/scalable/sd_card.svg</file>
+        <file alias="scalable/star.svg">icons/scalable/star.svg</file>
+        <file alias="scalable/list-add.svg">icons/scalable/list-add.svg</file>
+        <file alias="scalable/plus.svg">icons/scalable/plus.svg</file>
+        <file alias="scalable/lock.svg">icons/scalable/lock.svg</file>
+        <file alias="scalable/view-refresh.svg">icons/scalable/view-refresh.svg</file>
+        <file alias="scalable/refresh.svg">icons/scalable/refresh.svg</file>
+        <file alias="scalable/sync.svg">icons/scalable/sync.svg</file>
+        <file alias="scalable/no_avatar.svg">icons/scalable/no_avatar.svg</file>
+        <file alias="scalable/connected.svg">icons/scalable/connected.svg</file>
+        <file alias="scalable/connected_notification.svg">icons/scalable/connected_notification.svg</file>
+        <file alias="scalable/disconnected.svg">icons/scalable/disconnected.svg</file>
+        <file alias="scalable/checked.svg">icons/scalable/checked.svg</file>
+        <file alias="scalable/failed.svg">icons/scalable/failed.svg</file>
+        <file alias="scalable/info.svg">icons/scalable/info.svg</file>
+        <file alias="scalable/search.svg">icons/scalable/search.svg</file>
+        <file alias="scalable/view-grid.svg">icons/scalable/view-grid.svg</file>
+        <file alias="scalable/view-list.svg">icons/scalable/view-list.svg</file>
+        <file alias="scalable/view-sort.svg">icons/scalable/view-sort.svg</file>
+    </qresource>
+    <qresource prefix="sudachi">
+        <file>style.qss</file>
+        <file>check.svg</file>
+        <file>chevron-down.svg</file>
+        <file>chevron-up.svg</file>
+        <file>chevron-right.svg</file>
+    </qresource>
+</RCC>
